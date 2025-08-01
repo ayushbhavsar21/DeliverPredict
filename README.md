@@ -56,12 +56,12 @@ The project focused on both **predictive modeling** and **insight extraction**:
 
 | Model               | Accuracy |
 | ------------------- | -------- |
-| Decision Tree       | **69%**  |
-| Random Forest       | 68%      |
-| Logistic Regression | 67%      |
-| K-Nearest Neighbors | 65%      |
+| Decision Tree       | 69.34%  |
+| Random Forest       | 71.35%      |
+| Logistic Regression | 63.91%      |
+| K-Nearest Neighbors | 75.66%      |
 
-The **Decision Tree** model performed the best on this dataset.
+The **K-Nearest Neighbors** model performed the best on this dataset.
 
 ---
 
